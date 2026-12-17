@@ -1,0 +1,15 @@
+{
+  "name": "node-mysql-backend",
+  "version": "1.0.0",
+  "description": "Layered Node.js + Express backend with MySQL2 (XAMPP)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0",
+    "nodemailer": "^10.6.7"
+  }
+}
